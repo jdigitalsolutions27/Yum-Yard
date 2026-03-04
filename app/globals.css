@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 38 44% 97%;
+  --foreground: 28 18% 14%;
+  --card: 0 0% 100%;
+  --card-foreground: 28 18% 14%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 28 18% 14%;
+  --primary: 39 61% 48%;
+  --primary-foreground: 40 33% 96%;
+  --secondary: 35 45% 93%;
+  --secondary-foreground: 25 18% 18%;
+  --muted: 36 32% 92%;
+  --muted-foreground: 27 12% 39%;
+  --accent: 39 52% 89%;
+  --accent-foreground: 25 18% 18%;
+  --border: 32 26% 84%;
+  --input: 32 26% 84%;
+  --ring: 39 61% 48%;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    background-image:
+      radial-gradient(circle at top, rgba(194, 149, 59, 0.15), transparent 30%),
+      linear-gradient(180deg, #f8f3ea 0%, #fcfaf7 35%, #f5eee3 100%);
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-display tracking-[-0.03em];
+  }
+
+  ::selection {
+    background: rgba(194, 149, 59, 0.22);
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .glass-panel {
+    background: rgba(255, 255, 255, 0.72);
+    backdrop-filter: blur(18px);
+  }
+
+  .section-padding {
+    @apply py-16 md:py-20 lg:py-24;
+  }
+}
+
+@keyframes shimmer {
+  from {
+    background-position: 200% 0;
+  }
+
+  to {
+    background-position: -200% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

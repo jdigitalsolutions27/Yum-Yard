@@ -1,0 +1,51 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" rx="48" fill="#18120F"/>
+  <rect width="1200" height="900" rx="48" fill="url(#bg)"/>
+  <ellipse cx="610" cy="478" rx="334" ry="214" fill="#F2E6D7"/>
+  <ellipse cx="610" cy="478" rx="288" ry="186" fill="#FFF8F0"/>
+  <g filter="url(#shadow)">
+    <path d="M434 400C480 352 560 336 626 372C682 402 725 455 767 525C728 567 683 597 630 614C546 641 454 622 387 578C387 508 399 455 434 400Z" fill="url(#ribs)"/>
+    <path d="M468 369C513 336 574 329 632 351C687 372 734 414 776 472C750 494 708 511 656 518C566 531 486 492 447 417C446 400 452 383 468 369Z" fill="url(#glaze)"/>
+  </g>
+  <path d="M514 364L538 454" stroke="#F4E1C0" stroke-width="12" stroke-linecap="round"/>
+  <path d="M579 349L603 456" stroke="#F4E1C0" stroke-width="12" stroke-linecap="round"/>
+  <path d="M645 360L670 474" stroke="#F4E1C0" stroke-width="12" stroke-linecap="round"/>
+  <ellipse cx="421" cy="586" rx="92" ry="46" transform="rotate(-22 421 586)" fill="#B78F34"/>
+  <ellipse cx="815" cy="603" rx="108" ry="52" transform="rotate(10 815 603)" fill="#D5AE44"/>
+  <ellipse cx="819" cy="602" rx="78" ry="36" transform="rotate(10 819 602)" fill="#F0D06B"/>
+  <path d="M800 566C827 589 854 603 889 613" stroke="#8AB364" stroke-width="16" stroke-linecap="round"/>
+  <path d="M787 607C816 619 847 624 883 626" stroke="#71944F" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="780" cy="270" r="104" fill="url(#highlight)" fill-opacity="0.65"/>
+  <text x="96" y="120" fill="#F7F1E7" font-family="Georgia, serif" font-size="62" letter-spacing="12">SPICY BBQ RIBS</text>
+  <text x="97" y="180" fill="#D0B893" font-family="Arial, sans-serif" font-size="24" letter-spacing="8">CHARRED CORN AND RICE</text>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#211814"/>
+      <stop offset="0.45" stop-color="#583519"/>
+      <stop offset="1" stop-color="#1E1512"/>
+    </linearGradient>
+    <linearGradient id="ribs" x1="435" y1="383" x2="731" y2="591" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6A1F14"/>
+      <stop offset="0.45" stop-color="#9A2D1A"/>
+      <stop offset="1" stop-color="#5B120D"/>
+    </linearGradient>
+    <linearGradient id="glaze" x1="487" y1="338" x2="703" y2="507" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F0C760"/>
+      <stop offset="0.45" stop-color="#D27020"/>
+      <stop offset="1" stop-color="#922519"/>
+    </linearGradient>
+    <radialGradient id="highlight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(780 270) rotate(90) scale(104)">
+      <stop stop-color="#F0C05B"/>
+      <stop offset="1" stop-color="#F0C05B" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="355" y="322" width="483" height="352" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="12"/>
+      <feGaussianBlur stdDeviation="16"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.12 0 0 0 0 0.06 0 0 0 0 0.03 0 0 0 0.28 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_1"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_1" result="shape"/>
+    </filter>
+  </defs>
+</svg>

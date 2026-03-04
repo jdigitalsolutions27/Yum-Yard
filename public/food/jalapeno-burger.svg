@@ -1,0 +1,41 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" rx="48" fill="#17120F"/>
+  <rect width="1200" height="900" rx="48" fill="url(#bg)"/>
+  <ellipse cx="612" cy="488" rx="330" ry="210" fill="#F1E3D2"/>
+  <ellipse cx="612" cy="488" rx="284" ry="180" fill="#FFF8EF"/>
+  <path d="M431 444C431 358 509 291 612 291C715 291 793 358 793 444H431Z" fill="url(#bunTop)"/>
+  <path d="M431 546H793C793 621 714 677 612 677C510 677 431 621 431 546Z" fill="url(#bunBottom)"/>
+  <rect x="455" y="520" width="314" height="46" rx="23" fill="#7F3C1D"/>
+  <rect x="451" y="481" width="322" height="34" rx="17" fill="#E8B942"/>
+  <path d="M452 465C497 428 539 409 593 407C651 406 698 428 772 469C720 495 678 506 614 506C550 506 509 495 452 465Z" fill="#5BA34B"/>
+  <path d="M466 537C532 553 588 558 646 555C692 552 729 547 761 537" stroke="#F6C255" stroke-width="10" stroke-linecap="round" stroke-opacity="0.5"/>
+  <circle cx="538" cy="354" r="8" fill="#FFF0C8"/>
+  <circle cx="581" cy="336" r="7" fill="#FFF0C8"/>
+  <circle cx="626" cy="347" r="8" fill="#FFF0C8"/>
+  <circle cx="670" cy="335" r="7" fill="#FFF0C8"/>
+  <circle cx="712" cy="354" r="8" fill="#FFF0C8"/>
+  <ellipse cx="485" cy="445" rx="34" ry="20" transform="rotate(-8 485 445)" fill="#3F8A33"/>
+  <ellipse cx="721" cy="450" rx="34" ry="20" transform="rotate(12 721 450)" fill="#3F8A33"/>
+  <ellipse cx="785" cy="274" rx="108" ry="108" fill="url(#highlight)" fill-opacity="0.6"/>
+  <text x="96" y="120" fill="#F7F1E7" font-family="Georgia, serif" font-size="62" letter-spacing="12">JALAPENO BURGER</text>
+  <text x="97" y="180" fill="#D0B893" font-family="Arial, sans-serif" font-size="24" letter-spacing="8">SMASHED BEEF WITH HEAT</text>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#221914"/>
+      <stop offset="0.4" stop-color="#5A3819"/>
+      <stop offset="1" stop-color="#1D1511"/>
+    </linearGradient>
+    <linearGradient id="bunTop" x1="431" y1="291" x2="431" y2="444" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EDC56B"/>
+      <stop offset="1" stop-color="#C9882A"/>
+    </linearGradient>
+    <linearGradient id="bunBottom" x1="431" y1="546" x2="431" y2="677" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DDA743"/>
+      <stop offset="1" stop-color="#C28428"/>
+    </linearGradient>
+    <radialGradient id="highlight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(785 274) rotate(90) scale(108)">
+      <stop stop-color="#F0C05B"/>
+      <stop offset="1" stop-color="#F0C05B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>

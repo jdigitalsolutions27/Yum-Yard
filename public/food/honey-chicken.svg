@@ -1,0 +1,41 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" rx="48" fill="#1A1410"/>
+  <rect width="1200" height="900" rx="48" fill="url(#bg)"/>
+  <ellipse cx="612" cy="470" rx="332" ry="214" fill="#F3E6D4"/>
+  <ellipse cx="612" cy="470" rx="286" ry="182" fill="#FFF9F1"/>
+  <ellipse cx="610" cy="466" rx="238" ry="142" fill="#DCA237"/>
+  <ellipse cx="610" cy="466" rx="210" ry="122" fill="#E2AE4C"/>
+  <path d="M429 457C448 394 501 349 562 349C632 349 689 404 703 476C685 534 633 579 564 579C500 579 446 534 429 457Z" fill="#9D4E1F"/>
+  <path d="M505 351C565 320 650 334 701 412C673 442 641 467 585 478C529 490 475 475 434 448C441 406 464 374 505 351Z" fill="#B86429"/>
+  <path d="M475 434C523 397 603 390 677 424C653 464 623 494 569 512C520 528 472 524 430 501C437 475 450 452 475 434Z" fill="#E4B455"/>
+  <path d="M592 313C663 326 721 381 753 456C770 493 782 526 790 557C730 585 647 601 573 590C508 580 446 552 395 509C412 445 447 388 498 350C527 329 560 315 592 313Z" fill="url(#glaze)"/>
+  <circle cx="780" cy="288" r="116" fill="url(#highlight)" fill-opacity="0.55"/>
+  <path d="M416 368C449 392 480 404 517 411" stroke="#FFF1C5" stroke-width="18" stroke-linecap="round" stroke-opacity="0.45"/>
+  <path d="M699 465C679 516 641 556 584 581" stroke="#FFF1C5" stroke-width="16" stroke-linecap="round" stroke-opacity="0.38"/>
+  <g opacity="0.9">
+    <ellipse cx="820" cy="600" rx="94" ry="44" transform="rotate(-18 820 600)" fill="#7AA157"/>
+    <ellipse cx="404" cy="592" rx="88" ry="40" transform="rotate(22 404 592)" fill="#7AA157"/>
+    <ellipse cx="476" cy="632" rx="74" ry="34" transform="rotate(-6 476 632)" fill="#73974F"/>
+  </g>
+  <circle cx="744" cy="646" r="22" fill="#E84F3E"/>
+  <circle cx="776" cy="630" r="18" fill="#EA5B42"/>
+  <circle cx="809" cy="649" r="16" fill="#E84F3E"/>
+  <text x="96" y="120" fill="#F7F1E7" font-family="Georgia, serif" font-size="62" letter-spacing="12">HONEY CHICKEN</text>
+  <text x="97" y="180" fill="#D0B893" font-family="Arial, sans-serif" font-size="24" letter-spacing="8">YUM YARD SIGNATURE</text>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#231A15"/>
+      <stop offset="0.45" stop-color="#5C3A1A"/>
+      <stop offset="1" stop-color="#1D1713"/>
+    </linearGradient>
+    <linearGradient id="glaze" x1="452" y1="343" x2="731" y2="596" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F6D47B"/>
+      <stop offset="0.48" stop-color="#D98B2E"/>
+      <stop offset="1" stop-color="#8C3E1B"/>
+    </linearGradient>
+    <radialGradient id="highlight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(780 288) rotate(90) scale(116)">
+      <stop stop-color="#F3C86B"/>
+      <stop offset="1" stop-color="#F3C86B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>
